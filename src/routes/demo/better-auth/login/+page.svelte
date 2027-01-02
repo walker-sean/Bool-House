@@ -6,7 +6,7 @@
 </script>
 
 <h1>Login</h1>
-<form method="post" action="?/signInEmail" use:enhance>
+<form method="post" action="?/signInEmail" {@attach enhance()}>
 	<label>
 		Email
 		<input
